@@ -8,11 +8,11 @@
 //   color    the cabinet's neon colour
 //   art      which drawing from ART below goes on the screen
 // ---------------------------------------------------------------------------
-const SITE_VERSION = 'v0.1.3';
+const SITE_VERSION = 'v0.1.4';
 
 const GAMES = [
   { name: 'STORMWAKE GP',    version: 'v0.24.0', status: 'Playable',       color: '#22d8e8', art: 'boat',   link: 'https://teprice92.github.io/stormwake-gp/', blurb: 'Hydro Thunder-style boat racing: themed courses, secret paths, and a generated 3D fleet.' },
-  { name: 'Fare Frenzy',     version: 'v0.12.0', status: 'Playable',       color: '#ffc917', art: 'taxi',   link: 'https://teprice92.github.io/fare-frenzy/',  blurb: 'A Crazy Taxi successor with voiced drivers: grab a fare, drift the corners, beat the clock.' },
+  { name: 'Fare Frenzy',     version: 'v0.13.0', status: 'Playable',       color: '#ffc917', art: 'taxi',   link: 'https://teprice92.github.io/fare-frenzy/',  blurb: 'A Crazy Taxi successor with voiced drivers: grab a fare, drift the corners, beat the clock.' },
   { name: 'Robo Arena',      version: 'v0.3.0',  status: 'Playable',       color: '#ff8126', art: 'robots', link: 'https://teprice92.github.io/robo-arena/',   blurb: 'A Custom Robo-inspired arena battler with linked 2-player fights.' },
   { name: 'D&D Map Builder', version: 'v0.2.0',  status: 'In development', color: '#ff5a52', art: 'map',    link: null, note: 'No public link yet', blurb: 'A battle map editor with AI help when you bring your own key.' },
   { name: 'Pour Decisions',  version: 'v18',     status: 'Playable',       color: '#ff5cad', art: 'drinks', link: 'https://pour-decisions-sepia.vercel.app/',  blurb: 'A party drinking game for people who should know better.' },
