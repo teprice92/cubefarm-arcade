@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CubeFarm Arcade</title>
+<meta name="description" content="Taylor's games and apps, all on one arcade floor. Pick a cabinet and press start.">
+<meta name="theme-color" content="#120c20">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="intro">
+    <div class="sign">
+      <div class="sign-face">
+        <img src="assets/logo.svg" alt="" width="128" height="144">
+        <h1><span>CubeFarm</span> <span>Arcade</span></h1>
+      </div>
+    </div>
+    <p class="lead">Taylor's games and apps, all on one floor. Pick a cabinet and press start.</p>
+    <p class="hero-actions"><a class="start" href="#floor">See the cabinets</a> <span class="site-version" data-site-version></span></p>
+  </div>
+  <div class="farm" id="farm"></div>
+</header>
+<main id="floor">
+  <h2>Pick a cabinet</h2>
+  <ul class="cabinets" id="cabinets"></ul>
+  <noscript><p class="lead">The cabinets need JavaScript to light up. Please turn it on and reload.</p></noscript>
+</main>
+<footer>
+  <img src="assets/logo.svg" alt="" width="40" height="45">
+  <p>Built in the CubeFarm</p>
+  <span class="site-version" data-site-version></span>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

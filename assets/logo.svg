@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 144" role="img" aria-label="CubeFarm Arcade">
+  <!-- An arcade cabinet folded into a cube: face on the left, coin door on the right, joystick on top. -->
+  <path d="M64 34 107 59 107 109 64 134 21 109 21 59Z" fill="#0b0814" stroke="#0b0814" stroke-width="10" stroke-linejoin="round"/>
+  <g transform="matrix(.43 .25 -.43 .25 64 34)">
+    <path fill="#ffd23f" d="M0 0h100v100H0z"/>
+    <path fill="#fff1ad" d="M0 0h100v6H6v94H0z"/>
+    <circle cx="42" cy="42" r="20" fill="#c98a00"/>
+    <circle cx="80" cy="50" r="9" fill="#ff3d5a"/><circle cx="80" cy="76" r="9" fill="#12a5b8"/><circle cx="54" cy="82" r="9" fill="#ff3d5a"/>
+  </g>
+  <g transform="matrix(.43 .25 0 .5 21 59)">
+    <path fill="#ff3d5a" d="M0 0h100v100H0z"/>
+    <path fill="#1b1030" d="M11 11h78v78H11z"/>
+    <path fill="#2de2e6" d="M26 28h14v20H26zM60 28h14v20H60zM20 58h12v10H20zM68 58h12v10H68zM32 68h36v10H32z"/>
+  </g>
+  <g transform="matrix(.43 -.25 0 .5 64 84)">
+    <path fill="#a81840" d="M0 0h100v100H0z"/>
+    <path fill="#6d0c2b" d="M18 20h64v62H18z"/>
+    <path fill="#ffd23f" d="M28 32h18v26H28zM54 32h18v26H54z"/>
+    <path fill="#3a0517" d="M35 37h4v16h-4zM61 37h4v16h-4zM28 68h44v7H28z"/>
+  </g>
+  <path d="M64 55V26" stroke="#e9e4f5" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="64" cy="20" r="13" fill="#ff3d5a"/><path d="M55 18a10 10 0 0 1 9-8" fill="none" stroke="#ffc0ca" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
